@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="932" viewBox="0 0 430 932">
+<defs><filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="12" flood-color="#13233a" flood-opacity=".09"/></filter></defs>
+<rect width="430" height="932" fill="#f4f6fa"/>
+<rect x="0" y="0" width="430" height="45" fill="#f4f6fa"/><text x="25" y="28" font-family="Arial" font-size="14" font-weight="700" fill="#172033">9:41</text><text x="371" y="28" font-family="Arial" font-size="13" fill="#172033">●  ▰  ▴</text>
+<text x="25" y="82" font-family="Arial" font-size="14" font-weight="700" letter-spacing="1.8" fill="#667085">CONVERSATION TIMER</text><text x="25" y="119" font-family="Arial" font-size="29" font-weight="700" fill="#172033">Session in progress</text>
+<rect x="25" y="140" width="380" height="54" rx="16" fill="#fff" filter="url(#shadow)"/><circle cx="51" cy="167" r="6" fill="#21a675"/><text x="69" y="173" font-family="Arial" font-size="14" fill="#344054">Listening</text><text x="379" y="173" text-anchor="end" font-family="Arial" font-size="21" font-weight="700" fill="#172033">06:00</text>
+<rect x="25" y="211" width="183" height="120" rx="18" fill="#fff" filter="url(#shadow)"/><rect x="25" y="211" width="183" height="5" rx="2.5" fill="#e34f55"/><circle cx="49" cy="240" r="6" fill="#e34f55"/><text x="64" y="245" font-family="Arial" font-size="14" font-weight="700" fill="#344054">RED · Speaker 1</text><text x="47" y="286" font-family="Arial" font-size="32" font-weight="700" fill="#172033">03:42</text><text x="47" y="311" font-family="Arial" font-size="13" fill="#667085">62% of speaking time</text>
+<rect x="222" y="211" width="183" height="120" rx="18" fill="#fff" filter="url(#shadow)"/><rect x="222" y="211" width="183" height="5" rx="2.5" fill="#4567dc"/><circle cx="246" cy="240" r="6" fill="#4567dc"/><text x="261" y="245" font-family="Arial" font-size="14" font-weight="700" fill="#344054">BLUE · Speaker 2</text><text x="244" y="286" font-family="Arial" font-size="32" font-weight="700" fill="#172033">02:18</text><text x="244" y="311" font-family="Arial" font-size="13" fill="#667085">38% of speaking time</text>
+<rect x="25" y="349" width="380" height="453" rx="20" fill="#fff" filter="url(#shadow)"/><text x="47" y="383" font-family="Arial" font-size="17" font-weight="700" fill="#172033">Talk time timeline</text><text x="383" y="383" text-anchor="end" font-family="Arial" font-size="12" fill="#667085">1 dot = 1 second</text>
+<circle cx="51" cy="411" r="4" fill="#e34f55"/><text x="61" y="415" font-family="Arial" font-size="11" fill="#667085">RED</text><circle cx="107" cy="411" r="4" fill="#4567dc"/><text x="117" y="415" font-family="Arial" font-size="11" fill="#667085">BLUE</text><circle cx="174" cy="411" r="4" fill="#e5e9f0" stroke="#b7c0ce"/><text x="184" y="415" font-family="Arial" font-size="11" fill="#667085">SILENCE</text><line x1="45" y1="431" x2="385" y2="431" stroke="#edf0f5"/>
+<g font-family="Arial" font-size="11" fill="#667085" text-anchor="end">
+<text x="77" y="459">00</text><text x="77" y="512">01</text><text x="77" y="565">02</text><text x="77" y="618">03</text><text x="77" y="671">04</text><text x="77" y="724">05</text>
+</g><g stroke-linecap="round" stroke-width="5">
+<path d="M96 455 H350" stroke="#e34f55"/><path d="M96 463 H345" stroke="#e34f55"/>
+<path d="M96 484 H235" stroke="#e34f55"/><path d="M235 484 H353" stroke="#4567dc"/><path d="M96 492 H350" stroke="#4567dc"/>
+<path d="M96 537 H290" stroke="#4567dc"/><path d="M290 537 H351" stroke="#e34f55"/><path d="M96 545 H348" stroke="#e34f55"/>
+<path d="M96 590 H180" stroke="#e34f55"/><path d="M180 590 H350" stroke="#4567dc"/><path d="M96 598 H351" stroke="#4567dc"/>
+<path d="M96 643 H320" stroke="#e34f55"/><path d="M320 643 H352" stroke="#4567dc"/><path d="M96 651 H348" stroke="#e34f55"/>
+<path d="M96 696 H210" stroke="#4567dc"/><path d="M210 696 H350" stroke="#4567dc"/><path d="M96 704 H352" stroke="#e5e9f0"/>
+</g><text x="96" y="769" font-family="Arial" font-size="12" fill="#98a2b3">Scroll to review the full conversation</text>
+<rect x="25" y="821" width="380" height="74" rx="22" fill="#172033"/><circle cx="183" cy="858" r="10" fill="#fff"/><rect x="192" y="848" width="4" height="20" rx="2" fill="#fff"/><text x="220" y="864" font-family="Arial" font-size="16" font-weight="700" fill="#fff">Stop session</text>
+<text x="215" y="918" text-anchor="middle" font-family="Arial" font-size="11" fill="#98a2b3">Audio is analyzed live and not saved</text>
+</svg>
