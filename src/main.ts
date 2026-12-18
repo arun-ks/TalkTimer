@@ -8,8 +8,7 @@ const COLOURS = ['#e64f58', '#4b69dc'];
 document.title = 'TalkTimer · Conversation time';
 document.body.innerHTML = `
 <main class="tt-app">
-  <div class="tt-eyebrow">CONVERSATION TIMER</div>
-  <header class="tt-heading"><h1>TalkTimer</h1><span class="tt-local"><i></i>ON-DEVICE</span></header>
+  <header class="tt-heading"><h1>TalkTimer</h1></header>
   <section class="tt-status"><div class="tt-status-left"><span id="live-indicator" class="tt-indicator"></span><span id="status">Ready when you are</span></div><time id="elapsed">00:00</time></section>
   <section class="tt-speakers">
     <article class="tt-card" style="--speaker:#e64f58"><div class="tt-speaker-name"><i></i>RED <span>· Speaker 1</span></div><div id="red-time" class="tt-time">00:00</div><div id="red-share" class="tt-share">0% of speaking time</div></article>
